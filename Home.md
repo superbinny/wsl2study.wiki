@@ -1,5 +1,5 @@
-Welcome to the wsl2study wiki!
 # 让WSL2中的Kali使用无线网卡
+
 最近在研究破解WIFI密码，由于有了新的WPA3安全标准，因此，也产生了新的破解思路，即利用等同于4次握手的PMKID，来直接破解密码，而PMKID简直太强大了。
 看看以下破解公式，就知道用PMKID破解无线密码，变得轻松很多。具体原理就不在这里深入探讨了，以后准备找个时间专门讨论这个问题：
 PMKID = HMAC-SHA1-128(PMK, "PMK Name" | MAC_AP | MAC_STA)
